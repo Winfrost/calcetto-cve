@@ -12518,6 +12518,6 @@
   ],
   "settings": {
     "minSolo": 10,
-    "minPair": 14
+    "minPair": 5
   }
 }
